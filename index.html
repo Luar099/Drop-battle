@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Battle Drop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section id="startScreen" class="screen active">
+      <div class="brand">KEYLØR</div>
+      <h1>Battle Drop</h1>
+      <p class="subtitle">Vote nas estampas e ajude a escolher o próximo drop.</p>
+
+      <div class="warning">
+        <h2>Aviso de Confidencialidade</h2>
+        <p>
+          As estampas exibidas neste site são totalmente confidenciais. É proibido tirar print,
+          copiar, compartilhar, repostar ou enviar as imagens para qualquer pessoa. Ao continuar,
+          você concorda em manter tudo dentro deste site.
+        </p>
+      </div>
+
+      <label for="userName">Seu nome</label>
+      <input id="userName" type="text" placeholder="Digite seu nome" autocomplete="name" />
+      <button id="startBtn">Começar votação</button>
+      <p id="nameError" class="error"></p>
+    </section>
+
+    <section id="battleScreen" class="screen">
+      <div class="topbar">
+        <span id="playerName"></span>
+        <span id="progressText"></span>
+      </div>
+
+      <h2>Escolha a melhor</h2>
+      <p class="hint">Toque na camisa que você compraria.</p>
+
+      <div class="battle">
+        <button class="card" id="leftCard">
+          <img id="leftImg" src="" alt="Camisa da esquerda" />
+          <strong id="leftName"></strong>
+          <span>Escolher</span>
+        </button>
+
+        <div class="versus">VS</div>
+
+        <button class="card" id="rightCard">
+          <img id="rightImg" src="" alt="Camisa da direita" />
+          <strong id="rightName"></strong>
+          <span>Escolher</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="resultScreen" class="screen">
+      <div class="brand">KEYLØR</div>
+      <h1>Resultado Final</h1>
+      <p id="winnerText" class="winner"></p>
+      <img id="winnerImg" class="winner-img" src="" alt="Camisa vencedora" />
+
+      <div class="summary">
+        <h2>Suas escolhas</h2>
+        <ul id="voteList"></ul>
+      </div>
+
+      <label for="feedback">Feedback final</label>
+      <textarea id="feedback" placeholder="Qual você mais compraria? O que mudaria? Alguma ideia para a marca?"></textarea>
+
+      <button id="copyBtn">Copiar resultado</button>
+      <button id="whatsBtn" class="secondary">Enviar no WhatsApp</button>
+      <button id="restartBtn" class="ghost">Votar de novo</button>
+      <p class="small">Dica: depois você pode trocar as imagens e nomes no arquivo script.js.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
